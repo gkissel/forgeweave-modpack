@@ -1,0 +1,16 @@
+name = "Forgeweave"
+filename = "forgeweave-1.3.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lVdUPPLr/versions/3llwa9Sw/forgeweave-1.3.4.jar"
+hash-format = "sha512"
+hash = "e8ac29e1f69de5537e45ed0287e294e1423d890182e5b4dfbf0cba7a488c88ed43f95883112c03d85a5c4fd786271edecf91b6b452f442c8e2a84f9c0121dc90"
+
+[update]
+[update.curseforge]
+file-id = 10722955
+project-id = 1657493
+[update.modrinth]
+mod-id = "lVdUPPLr"
+version = "3llwa9Sw"

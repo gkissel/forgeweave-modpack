@@ -1,0 +1,222 @@
+{
+  "balm": {
+    "name": "Balm",
+    "version": "21.0.68+neoforge-1.21.1",
+    "match": "identical",
+    "file": {
+      "filename": "balm-neoforge-1.21.1-21.0.68.jar",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+      "size": 786009,
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+      "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760"
+    },
+    "modrinth": {
+      "project": "MBAkmtvl",
+      "slug": "balm",
+      "version": "b9HO7oBA"
+    },
+    "curseforge": {
+      "project": 531761,
+      "slug": "balm",
+      "file": 10032224,
+      "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+      "third-party": true
+    },
+    "authors": [
+      "BlayTheNinth"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "license-url": "https://mods.twelveiterations.com/permissions",
+    "requires": [],
+    "requires-curseforge": [],
+    "packs": [
+      "modrinth",
+      "curseforge"
+    ]
+  },
+  "better-advanced-tooltips": {
+    "name": "Better Advanced Tooltips",
+    "version": "2101.1.0-build.5",
+    "match": "identical",
+    "file": {
+      "filename": "better-advanced-tooltips-2101.1.0-build.5.jar",
+      "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
+      "size": 37653,
+      "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
+      "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142"
+    },
+    "modrinth": {
+      "project": "iHLDc0eo",
+      "slug": "better-advanced-tooltips",
+      "version": "uPFbnD32"
+    },
+    "curseforge": {
+      "project": 1637623,
+      "slug": "better-advanced-tooltips",
+      "file": 8576077,
+      "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
+      "third-party": true
+    },
+    "authors": [
+      "Lat"
+    ],
+    "license": "MIT",
+    "license-url": null,
+    "requires": [],
+    "requires-curseforge": [],
+    "packs": [
+      "modrinth",
+      "curseforge"
+    ]
+  },
+  "default-options": {
+    "name": "Default Options",
+    "version": "21.1.8+neoforge-1.21.1",
+    "match": "identical",
+    "file": {
+      "filename": "defaultoptions-neoforge-1.21.1-21.1.8.jar",
+      "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1zt17WsC/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+      "size": 105507,
+      "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
+      "sha512": "29f66777068d92b1e149630d569441e5176ac40ec5cb4ee6c63c565aa7d475587a5097f59c433d69a39fd238b64902e2ba742b30c26419de901c86a3300b848e"
+    },
+    "modrinth": {
+      "project": "WEg59z5b",
+      "slug": "default-options",
+      "version": "1zt17WsC"
+    },
+    "curseforge": {
+      "project": 232131,
+      "slug": "default-options",
+      "file": 8498229,
+      "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
+      "third-party": true
+    },
+    "authors": [
+      "BlayTheNinth"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "license-url": "https://mods.twelveiterations.com/permissions",
+    "requires": [
+      "MBAkmtvl"
+    ],
+    "requires-curseforge": [
+      531761
+    ],
+    "packs": [
+      "modrinth",
+      "curseforge"
+    ]
+  },
+  "forgeweave": {
+    "name": "Forgeweave",
+    "version": "mc1.21.1-v1.3.4",
+    "match": "identical",
+    "file": {
+      "filename": "forgeweave-1.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/lVdUPPLr/versions/3llwa9Sw/forgeweave-1.3.4.jar",
+      "size": 40550647,
+      "sha1": "cd374be087f56f6ae25548a9250e79b02a081c89",
+      "sha512": "e8ac29e1f69de5537e45ed0287e294e1423d890182e5b4dfbf0cba7a488c88ed43f95883112c03d85a5c4fd786271edecf91b6b452f442c8e2a84f9c0121dc90"
+    },
+    "modrinth": {
+      "project": "lVdUPPLr",
+      "slug": "forgeweave",
+      "version": "3llwa9Sw"
+    },
+    "curseforge": {
+      "project": 1657493,
+      "slug": "forgeweave",
+      "file": 10722955,
+      "sha1": "cd374be087f56f6ae25548a9250e79b02a081c89",
+      "third-party": false
+    },
+    "authors": [
+      "gkissel"
+    ],
+    "license": "MIT",
+    "license-url": null,
+    "requires": [],
+    "requires-curseforge": [],
+    "packs": [
+      "modrinth",
+      "curseforge"
+    ]
+  },
+  "kubejs": {
+    "name": "KubeJS",
+    "version": "2101.7.2-build.381",
+    "match": "same-content",
+    "file": {
+      "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar",
+      "size": 2295092,
+      "sha1": "b282ba250cdd247f319c016df02ff9e600caadb1",
+      "sha512": "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529"
+    },
+    "modrinth": {
+      "project": "umyGl7zF",
+      "slug": "kubejs",
+      "version": "GDXCpKlp"
+    },
+    "curseforge": {
+      "project": 238086,
+      "slug": "kubejs",
+      "file": 9396059,
+      "sha1": "c795402c73988ed0c03ce61767f9606aa1d606d8",
+      "third-party": true
+    },
+    "authors": [
+      "Lat"
+    ],
+    "license": "LGPL-3.0-only",
+    "license-url": null,
+    "requires": [
+      "iHLDc0eo",
+      "sk9knFPE"
+    ],
+    "requires-curseforge": [
+      416294,
+      1637623
+    ],
+    "packs": [
+      "modrinth",
+      "curseforge"
+    ]
+  },
+  "rhino": {
+    "name": "Rhino",
+    "version": "2101.2.7-build.85+Rhino-1.21",
+    "match": "same-content",
+    "file": {
+      "filename": "rhino-2101.2.7-build.85.jar",
+      "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar",
+      "size": 882075,
+      "sha1": "3c8d34c7efe9e42fc90506acbf9fc842d36f9a42",
+      "sha512": "0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693"
+    },
+    "modrinth": {
+      "project": "sk9knFPE",
+      "slug": "rhino",
+      "version": "cQ4POTah"
+    },
+    "curseforge": {
+      "project": 416294,
+      "slug": "rhino",
+      "file": 8218748,
+      "sha1": "370598a1d2321c8a705ce539eb970375f20150c3",
+      "third-party": true
+    },
+    "authors": [
+      "Lat"
+    ],
+    "license": "MPL-2.0",
+    "license-url": null,
+    "requires": [],
+    "requires-curseforge": [],
+    "packs": [
+      "modrinth",
+      "curseforge"
+    ]
+  }
+}

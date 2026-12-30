@@ -1,0 +1,10 @@
+# Log lines the server test accepts. One Python regular expression per line, matched with re.search, with a comment
+# above it that says why it is harmless. A line from Forgeweave itself never goes here: that is a bug to report.
+
+# Our config files hold only the options we decided. NeoForge fills in the rest on the first start and says so.
+# The test compares every value of ours afterwards, so a wrong option name still fails.
+Configuration file .*[\\/]config[\\/]forgeweave[\\/][a-z]+-(server|startup)\.toml is not correct\. Correcting$
+
+# Flywheel, which Forgeweave carries inside its jar, names an access transformer file it does not ship. Its own bug,
+# printed on every start and without effect.
+Access transformer file accesstransformer\.cfg provided by mod flywheel does not exist!$

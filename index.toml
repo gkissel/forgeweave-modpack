@@ -1,0 +1,63 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/forgeweave/compat-server.toml"
+hash = "4bcb807f8b9a6bcf9cd4c3450b013248190befb5b1126a5d1478e0c3d4a9243b"
+
+[[files]]
+file = "config/forgeweave/content-server.toml"
+hash = "8f5f96d845c45d46788d340cf24522e3b9db8ce43c2561f30347a82968ec814e"
+
+[[files]]
+file = "config/forgeweave/forms-startup.toml"
+hash = "b48d1e25c7cf5824a544849f92f7277a091995f7123f98abed720290bac89310"
+
+[[files]]
+file = "config/forgeweave/general-server.toml"
+hash = "c91df47aae4b99f5e0c500becd8a473fccd36831911d601a3eec1e00db1c4229"
+
+[[files]]
+file = "config/forgeweave/worldgen-server.toml"
+hash = "d43b0c83e6bd591bcd05e85890bce03dc9bc4cc0b12328bd078e69246747a275"
+
+[[files]]
+file = "kubejs/server_scripts/main.js"
+hash = "dc26c9e81cfc2baf18b604e206e546bcfb970921e5759a31a316de27d3cca5dc"
+
+[[files]]
+file = "kubejs/startup_scripts/main.js"
+hash = "6c9284cb3801eeeb8fbc8f8004e33c469aa12b00f7523e2d0507a17557d9bcef"
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "bcd8304030dacf1a4583bd7aa6236e3c066113f58f7a70bcd8fd10624ce09957"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "0ab82d0b25c0911f38c95063f8586b1776efd0d92fde367a6694b0482f17474e"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "f9e8b00248114bdae5715086223c85482f7bd8c00c07a7b618521a9beb223eb7"
+metafile = true
+
+[[files]]
+file = "mods/forgeweave.pw.toml"
+hash = "cede66eeb2942d6192487c4c171bf9c81036cd3884c0b07ed1ef9f4faf303d29"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "da3a63666a6491407550b39dd75ed3827bbc728adf02677026fd7b0c4ec37a7d"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "dc340996385f7f1502f8a4e06624fd1f824fd53d55175f90ebe6cf1f707771b8"
+metafile = true

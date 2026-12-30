@@ -1,0 +1,19 @@
+# Mods that exist on one site only, and what happens in our file for the other site. tools/mods.py add --only and every
+# check read this list. A mod with one address that is not here fails the build, and so does any jar inside our files
+# that "embed" does not allow. Being here does not put a mod in the pack.
+#
+# [slug on the site that has it]
+# only-on        curseforge or modrinth
+# other-pack     embed: the jar goes inside our file for the other site, unchanged. Needs permission and permission-link
+#                leave-out: the other file goes without the mod. Only for mods that run on the client alone, because
+#                players of both files have to be able to join the same server
+# reason         why the pack wants a mod that is not on both sites
+# license        what the page says
+# permission     the author's own words, copied from the page
+# permission-link  where they are
+# approved-link  only for a jar inside the CurseForge file: CurseForge's list of approved non-CurseForge mods, which has
+#                to name this mod. Look again before each release
+# checked        the day somebody read the links
+
+# A mod in the pack that does the job of another project some mod asks for: slug = [project ids on either site].
+[stands-in-for]

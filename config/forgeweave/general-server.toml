@@ -1,0 +1,13 @@
+# Only the options the pack decides. Forgeweave fills in the others with its own defaults.
+[general]
+	# The pack uses everything Forgeweave has, armor, Casters and leveling included.
+	classic = false
+	# Clay casts are the way to cast parts before there is gold.
+	enableClayCasts = true
+	# Metal parts are cast in the smeltery, never cut in the Part Builder.
+	craftCastableMaterials = false
+	spawnWithBook = true
+	# 1.5, 2, 2.5 and 3 ingots per ore, one step per smeltery core.
+	oreToIngotRatio = 2.0
+	# Tools improve through modifiers.
+	allowVanillaEnchanting = false

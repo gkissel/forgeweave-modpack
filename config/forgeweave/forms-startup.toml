@@ -1,0 +1,7 @@
+# Only the options the pack decides. Forgeweave fills in the others with its own defaults.
+# Turning a form off deletes its items from existing worlds, so these two stay as they are after the first release.
+[materialForms]
+	# Small and tiny dusts. Off keeps the item list short.
+	smallDusts = false
+	# Clumps, shards and dirty dusts, which only Mekanism uses.
+	oreProcessing = false
