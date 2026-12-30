@@ -267,6 +267,15 @@ class Pairs(unittest.TestCase):
 
 
 class Exports(unittest.TestCase):
+    def test_stray_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, files in (("a", ["x"]), ("b", ["x", "build.txt"])):
+                (Path(tmp) / name).mkdir()
+                (Path(tmp) / name / "index.toml").write_text("".join(f'[[files]]\nfile = "{f}"\nhash = "1"\n' for f in files))
+            build.check_committed_index(Path(tmp) / "a", Path(tmp) / "a")
+            with self.assertRaisesRegex(p.PackError, "build.txt"):
+                build.check_committed_index(Path(tmp) / "a", Path(tmp) / "b")
+
     def test_embedded_jar(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "x.zip"
