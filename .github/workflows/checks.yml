@@ -1,0 +1,31 @@
+name: Checks
+
+# Cheap and on every push, about half a minute. The server test is in server-test.yml.
+on:
+  push:
+    branches: ["**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/packwiz
+
+      - name: Test the tools
+        run: python3 tools/tests/test_tools.py
+
+      - name: Check the pack
+        run: python3 tools/check.py ${{ github.ref == 'refs/heads/main' && '--main' || '' }}

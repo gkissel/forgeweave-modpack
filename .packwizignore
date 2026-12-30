@@ -1,0 +1,11 @@
+# Files that live in this repository but never reach the player.
+/dist/
+/docs/
+/.github/
+/keys/
+LEIA-ME.md
+/LICENSE
+/quests/
+/README.md
+/testing/
+/tools/

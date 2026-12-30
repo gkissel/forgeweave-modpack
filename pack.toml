@@ -1,0 +1,13 @@
+name = "Forgeweave Modpack"
+version = "0.0.1"
+description = "The official Forgeweave modpack"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "37c903ba573035794b32968b5d72cfc580b8c075c9584a72988616419a737916"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.248"

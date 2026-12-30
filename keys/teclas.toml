@@ -1,0 +1,373 @@
+# Teclas do modpack. Minecraft 1.21.1 NeoForge. So o jogo e os mods que ja estao no pack.
+# Quando um mod entrar, ponha aqui as teclas dele, ou o nome em sem_tecla.
+#
+# padrao = o que o mod traz. pack = o que o pack entrega. So o que mudou (mudou = true) vai para o Default Options.
+# contexto: jogo, ambos (jogo e telas de inventario), criativo, tela (qualquer tela com a lista do JEI) ou tela:<nome>.
+# uso: apertar ou segurar.
+# O NeoForge da preferencia a combinacao: Ctrl+K nao dispara quem usa so K.
+# id com * ainda precisa ser confirmado no arquivo que o jogo gera.
+versao = 1
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.forward"
+acao = "Andar para frente"
+padrao = "key.keyboard.w"
+pack = "key.keyboard.w"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.left"
+acao = "Andar para a esquerda"
+padrao = "key.keyboard.a"
+pack = "key.keyboard.a"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.back"
+acao = "Andar para trás"
+padrao = "key.keyboard.s"
+pack = "key.keyboard.s"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.right"
+acao = "Andar para a direita"
+padrao = "key.keyboard.d"
+pack = "key.keyboard.d"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.jump"
+acao = "Pular"
+padrao = "key.keyboard.space"
+pack = "key.keyboard.space"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.sneak"
+acao = "Agachar"
+padrao = "key.keyboard.left.shift"
+pack = "key.keyboard.left.shift"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.sprint"
+acao = "Correr"
+padrao = "key.keyboard.left.control"
+pack = "key.keyboard.left.control"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.chat"
+acao = "Chat"
+padrao = "key.keyboard.t"
+pack = "key.keyboard.t"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.command"
+acao = "Comando"
+padrao = "key.keyboard.slash"
+pack = "key.keyboard.slash"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.playerlist"
+acao = "Lista de jogadores"
+padrao = "key.keyboard.tab"
+pack = "key.keyboard.tab"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.socialInteractions"
+acao = "Interações sociais"
+padrao = "key.keyboard.p"
+pack = "key.keyboard.p"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.screenshot"
+acao = "Captura de tela"
+padrao = "key.keyboard.f2"
+pack = "key.keyboard.f2"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.togglePerspective"
+acao = "Trocar a câmera"
+padrao = "key.keyboard.f5"
+pack = "key.keyboard.f5"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.fullscreen"
+acao = "Tela cheia"
+padrao = "key.keyboard.f11"
+pack = "key.keyboard.f11"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.advancements"
+acao = "Conquistas"
+padrao = "key.keyboard.l"
+pack = "key.keyboard.l"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.smoothCamera"
+acao = "Câmera suave"
+padrao = "key.keyboard.unknown"
+pack = "key.keyboard.unknown"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.spectatorOutlines"
+acao = "Contorno de jogadores"
+padrao = "key.keyboard.unknown"
+pack = "key.keyboard.unknown"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.inventory"
+acao = "Inventário"
+padrao = "key.keyboard.e"
+pack = "key.keyboard.e"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.swapOffhand"
+acao = "Trocar de mão"
+padrao = "key.keyboard.f"
+pack = "key.keyboard.f"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.drop"
+acao = "Largar item"
+padrao = "key.keyboard.q"
+pack = "key.keyboard.q"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.1"
+acao = "Espaço 1"
+padrao = "key.keyboard.1"
+pack = "key.keyboard.1"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.2"
+acao = "Espaço 2"
+padrao = "key.keyboard.2"
+pack = "key.keyboard.2"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.3"
+acao = "Espaço 3"
+padrao = "key.keyboard.3"
+pack = "key.keyboard.3"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.4"
+acao = "Espaço 4"
+padrao = "key.keyboard.4"
+pack = "key.keyboard.4"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.5"
+acao = "Espaço 5"
+padrao = "key.keyboard.5"
+pack = "key.keyboard.5"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.6"
+acao = "Espaço 6"
+padrao = "key.keyboard.6"
+pack = "key.keyboard.6"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.7"
+acao = "Espaço 7"
+padrao = "key.keyboard.7"
+pack = "key.keyboard.7"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.8"
+acao = "Espaço 8"
+padrao = "key.keyboard.8"
+pack = "key.keyboard.8"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.hotbar.9"
+acao = "Espaço 9"
+padrao = "key.keyboard.9"
+pack = "key.keyboard.9"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.attack"
+acao = "Atacar"
+padrao = "key.mouse.left"
+pack = "key.mouse.left"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.use"
+acao = "Usar"
+padrao = "key.mouse.right"
+pack = "key.mouse.right"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.pickItem"
+acao = "Pegar bloco"
+padrao = "key.mouse.middle"
+pack = "key.mouse.middle"
+contexto = "jogo"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.saveToolbarActivator"
+acao = "Salvar barra (criativo)"
+padrao = "key.keyboard.c"
+pack = "key.keyboard.c"
+contexto = "criativo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Minecraft"
+id = "key.loadToolbarActivator"
+acao = "Carregar barra (criativo)"
+padrao = "key.keyboard.x"
+pack = "key.keyboard.x"
+contexto = "criativo"
+uso = "segurar"
+fonte = "codigo 1.21.1"
+
+[[tecla]]
+mod = "Forgeweave"
+id = "key.forgeweave.veinmine"
+acao = "Vein Mine"
+padrao = "key.keyboard.grave.accent"
+pack = "key.keyboard.grave.accent"
+contexto = "jogo"
+uso = "segurar"
+fonte = "codigo do Forgeweave"
+
+[[tecla]]
+mod = "KubeJS"
+id = "key.kubejs.kubedex"
+acao = "Kubedex (ferramenta de quem faz pack)"
+padrao = "key.keyboard.k"
+pack = "key.keyboard.k"
+contexto = "ambos"
+uso = "apertar"
+fonte = "codigo 1.21.1"
+
+# Mods lidos no codigo e sem nenhuma tecla propria
+[sem_tecla]
+conferidos = ["Balm", "Better Advanced Tooltips", "Default Options", "Rhino"]

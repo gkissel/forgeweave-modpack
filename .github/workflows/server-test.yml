@@ -1,0 +1,48 @@
+name: Server test
+
+# The slow one: it downloads every mod and starts a dedicated server. Only for what is about to enter main.
+#
+# pull_request, never pull_request_target: a pull request from a fork runs here with a read-only token and no secrets,
+# after a maintainer approves the run.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: server-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  server:
+    name: Server
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/packwiz
+
+      - name: Check the pack as main would, asking both sites
+        run: python3 tools/check.py --main --online
+
+      - name: Build the three files
+        run: python3 tools/build.py
+
+      - name: Start the server
+        env:
+          JAVA: /usr/lib/jvm/temurin-21-jdk-amd64/bin/java
+        run: python3 tools/server_test.py dist/*-server.zip
+
+      - name: Keep the server logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: server-logs
+          path: dist/server-logs
+          retention-days: 7
+          if-no-files-found: ignore

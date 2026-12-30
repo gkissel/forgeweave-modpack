@@ -1,0 +1,4 @@
+# Only the options the pack decides. Forgeweave fills in the others with its own defaults.
+[worldgen]
+	cobaltRate = 20
+	arditeRate = 20

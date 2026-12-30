@@ -1,0 +1,22 @@
+name: packwiz
+description: Puts packwiz in PACKWIZ. Builds it from the pinned commit once, then takes it from the cache.
+inputs:
+  cache:
+    description: Set to false to always build it
+    default: "true"
+runs:
+  using: composite
+  steps:
+    - id: cache
+      if: inputs.cache == 'true'
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.local/share/packwiz-bin
+        key: packwiz-170b22d785959dda5876b54b7f16e1b807a57fb6-${{ runner.os }}-${{ runner.arch }}
+
+    - if: steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: GOBIN="$HOME/.local/share/packwiz-bin" go install github.com/packwiz/packwiz@170b22d785959dda5876b54b7f16e1b807a57fb6
+
+    - shell: bash
+      run: echo "PACKWIZ=$HOME/.local/share/packwiz-bin/packwiz" >> "$GITHUB_ENV"
