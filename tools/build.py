@@ -183,6 +183,16 @@ def build_server(root, target):
             z.writestr(info, data)
 
 
+def check_committed_index(root, tree):
+    """The refreshed index has to be the committed one. A stray file in the folder would go into the pack otherwise."""
+    if (Path(tree) / "index.toml").read_bytes() != (Path(root) / "index.toml").read_bytes():
+        ours, theirs = (tomllib.loads((Path(x) / "index.toml").read_text("utf-8")) for x in (root, tree))
+        ours, theirs = ({f["file"]: f["hash"] for f in x.get("files", [])} for x in (ours, theirs))
+        different = sorted(f for f in ours.keys() | theirs.keys() if ours.get(f) != theirs.get(f))
+        raise p.PackError(f"index.toml does not match the folder ({', '.join(different)}). Run packwiz refresh, or remove "
+                          "what does not belong")
+
+
 def build(out, test=False, jar=None):
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
@@ -195,6 +205,8 @@ def build(out, test=False, jar=None):
             jars = (f"mods/{spec['filename']}",)
             print(f"Test build with Forgeweave {spec['version']} ({spec['filename']})")
         p.packwiz(root, "refresh")
+        if not test:
+            check_committed_index(p.ROOT, root)
         mrpack, curseforge, server = (out / n for n in names(root, test))
         for f in (mrpack, curseforge, server):
             f.unlink(missing_ok=True)
